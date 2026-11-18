@@ -43,6 +43,8 @@ questionnaires." Table 1 is captioned "Demographic and baseline characteristics 
 ## Finding
 
 ```python
+import numpy as np
+
 np.random.seed(0)
 for column, mean, sd in [("Age", 72.5, 6.3), ("BMI", 27.8, 4.2), ("Functional Mobility", 3.2, 1.1),
                          ("Pain Level", 4.5, 2.3), ("Mental Health Status", 3.8, 1.2),
